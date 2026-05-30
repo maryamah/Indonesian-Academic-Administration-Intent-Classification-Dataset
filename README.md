@@ -1,0 +1,2 @@
+# Indonesian-Academic-Administration-Intent-Classification-Dataset
+The dataset was collected from Faculty of Advanced Technology and Multidiscipline, Universitas Airlangga. It contains 2,580 question distributed across 172 intent categories, with each intent represented by 15 question variations. The dataset covers academic and administrative inquiries and is designed for intent classification and chatbot research
